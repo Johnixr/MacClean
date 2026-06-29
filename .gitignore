@@ -1,0 +1,21 @@
+# Build artifacts
+build/
+*.app
+*.dSYM
+
+# Local secrets (API keys, tokens)
+.local-secrets.json
+
+# macOS
+.DS_Store
+*.swp
+*~
+
+# Xcode (if ever used)
+xcuserdata/
+DerivedData/
+*.xcodeproj/project.xcworkspace/xcshareddata/
+
+# IDE
+.idea/
+.vscode/
